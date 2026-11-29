@@ -1,103 +1,105 @@
-# 技术雷达 · 2026-11-28
+# 技术雷达 · 2026-11-29
 
 > 自动抓取，数据来自 Hacker News 与 GitHub Trending，按关注方向筛选。标题与描述保留英文原文，链接可直达。
 
 ## Hacker News 热门
 
-### [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389)
+### [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 
-- 747 分 · 326 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50664325)
-
-> After seeing the "Claude sabotages your ML research" posts, I was still skeptical, so I tested it on my own work. ITS VERY VERY REAL WTF Left: Claude model at 24k steps Right Gemini Neon model at ONLY 4k steps Breakdown in thread:
-
-### [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/)
-
-- 620 分 · 444 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50670757)
+- 973 分 · 388 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50676390)
 
 ### [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
 
-- 492 分 · 311 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50643158)
+- 543 分 · 341 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50643158)
 
-### [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
+### [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 
-- 431 分 · 307 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50670855)
+- 375 分 · 183 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50686688)
 
-> This lawsuit is about seeking justice for the millions of Virginians who maintain accounts on X and were misled by the company’s false reassurances that their data and images would be safe on the platform
+> Antigravity CLI Version 1.5.17 \(regressed vs 1.5.16\) Environment Context OS: Linux x86\_64 \(Fedora 45\) Shell: bash Terminal Emulator: not applicable \(reproduced via headless agy acp stdio client\) Ru...
 
-### [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+### [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
 
-- 376 分 · 135 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50676390)
+- 327 分 · 195 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50687973)
 
-### [First images of the impact of DART asteroid deflection experiment](https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/)
-
-- 229 分 · 70 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50657392)
-
-> DART made a really, really large mess. However, we didn’t really know what kind of mess."
-
-### ["What's Claude's fursona?" and other questions](https://herecomesthemoon.net/2026/11/whats-claudes-fursona/)
-
-- 204 分 · 198 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50662933)
-
-> Does Gemini 4 Neon mog Fable-5.2 on FursonaBench??
-
-### [Rvoip: VoIP stack in Rust](https://github.com/eisenzopf/rvoip)
-
-- 168 分 · 40 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50658632)
-
-> Open-source Rust SIP/VoIP stack: SIP, WebRTC, SRTP and AI voice agents behind one API. RFC 7502-benchmarked. - eisenzopf/rvoip
-
-### [Cyberpunk Television Shows](https://shellzine.net/cyberpunk-television/)
-
-- 121 分 · 107 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50644213)
-
-> A curated list of live action television shows in the cyberpunk genre.
+> I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan\(s\).
 
 ### [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 
-- 102 分 · 35 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50676752)
+- 314 分 · 97 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50676752)
 
 > A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make…
 
-### [SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/)
+### [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
 
-- 72 分 · 29 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50671651)
+- 185 分 · 22 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50641990)
 
-> Bring your sessions from your favorite harness, explore and visualize in a graph. Compare with your friends.
+> &lt;p&gt;The next rust trait solver, a large subsystem of the rust compiler that we've been trying to replace, will finally land in rust 1.102.0. In the last stages, before stabilizing it, its performance was a major blocker.
 
-### [Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10](https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/)
+### [Language Modeling Is Compression \[pdf\]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)
 
-- 59 分 · 15 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50670443)
+- 112 分 · 25 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50681474)
 
-### [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
+### [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 
-- 20 分 · 13 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50675831)
+- 94 分 · 26 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50687448)
 
-> Hi HN\! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs \(which Anthropic terms allow.\) Running so many different accounts meant that I…
+> Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C\+\+ 2.0's BCC.EXE. - abedegno/borland-reborn
 
-### [Opus 5.5 and Fable 5.2 made my overoptimized Rust code more overoptimized](https://minimaxir.com/2026/11/opus-fable/)
+### [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
 
-- 18 分 · 5 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50671220)
+- 71 分 · 66 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50687817)
 
-> I don’t want my benchmarks to be measured in milliseconds, I want them measured in microseconds.
+> Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.
 
-### [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/)
+### [Evidence Claude silently degrades output, instructed to hide it from the user](https://twitter.com/nixonist/status/2126542374914650114)
 
-- 17 分 · 1 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50678026)
+- 52 分 · 19 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50685907)
 
-> Google is getting flak for its decision to publish Android developers’ identifying information around the world to comply with European laws.
+> I was having Claude translate whole copyrighted books, which it had no problem with as long as they weren't political. As soon as I wanted it to compile materials from Unqualified Reservations, it started tripping itself up every 5 seconds,…
+
+### [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+
+- 51 分 · 19 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50685105)
+
+> Rockchip RK3588 platform implemented in Qemu. Contribute to petabyt/clanker-rkqemu development by creating an account on GitHub.
+
+### [Show HN: Pippin – Message your agents from any device](https://pippin.chat)
+
+- 46 分 · 31 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50680411)
+
+> Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent \(which will read the protocol\). It then gives you a QR code to scan with your phone/tablet.
+
+### [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates)
+
+- 24 分 · 36 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50688088)
+
+> Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances
+
+### [Show HN: Videotex-UI – a React UI kit inspired by the French Minitel](https://github.com/Gleaming0427/videotex-ui)
+
+- 9 分 · 1 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50686131)
+
+> React UI kit inspired by French Videotex: 40 × 25 grid, mosaic graphics, 8 colors, function keys - Gleaming0427/videotex-ui
+
+### [Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck](https://www.clawdtime.com/)
+
+- 6 分 · 6 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50670940)
+
+> I often use Codex/Claude for long-running tasks such as coding or video editing and hate it when it gets stuck while I’m away from my computer. I want a way to check in and operate my computer without being at my computer.
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · +1,372 star/日 — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity \+ infrastructure attack matrices.
-- [obra/superpowers](https://github.com/obra/superpowers) · +809 star/日 — An agentic skills framework &amp; software development methodology that works.
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) · +561 star/日 — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · +391 star/日 — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- [cursor/plugins](https://github.com/cursor/plugins) · +214 star/日 — Cursor plugin specification and official plugins
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · +717 star/日 — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550\+ data providers through one API.
-- [nginx/nginx](https://github.com/nginx/nginx) · +131 star/日 — The official NGINX Open Source repository.
-- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · +111 star/日 — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · +1,219 star/日 — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity \+ infrastructure attack matrices.
+- [obra/superpowers](https://github.com/obra/superpowers) · +825 star/日 — An agentic skills framework &amp; software development methodology that works.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) · +617 star/日 — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · +355 star/日 — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- [cursor/plugins](https://github.com/cursor/plugins) · +177 star/日 — Cursor plugin specification and official plugins
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · +657 star/日 — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550\+ data providers through one API.
+- [nginx/nginx](https://github.com/nginx/nginx) · +96 star/日 — The official NGINX Open Source repository.
+- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · +100 star/日 — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 ---
 
