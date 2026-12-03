@@ -1,108 +1,102 @@
-# 技术雷达 · 2026-12-02
+# 技术雷达 · 2026-12-03
 
 > 自动抓取，数据来自 Hacker News 与 GitHub Trending，按关注方向筛选。标题与描述保留英文原文，链接可直达。
 
 ## Hacker News 热门
 
-### [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+### [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
 
-- 932 分 · 461 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50698903)
+- 998 分 · 423 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50728302)
 
-> Contribute to QuixiAI/nvdriver development by creating an account on GitHub.
+> The beginning of wisdom is calling things by their right names.
 
-### [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
+### [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
 
-- 801 分 · 436 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50707834)
+- 714 分 · 466 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50735572)
 
-> A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.
-
-### [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-
-- 587 分 · 238 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50705136)
-
-### [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405)
-
-- 556 分 · 772 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50701252)
-
-> See also https://twitter.com/justalexoki/status/2127397764250456277 https://www.theguardian.com/technology/2026/nov/30/anthropic...
-
-### [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
-
-- 537 分 · 174 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50712416)
-
-> Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.
-
-### [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
-
-- 528 分 · 183 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50699217)
-
-> An LLM writes 97% of a language model's stored weights as code. 11% lower perplexity at the same size, and continual knowledge updates without training.
-
-### [Anthropic suspended us in the busiest week of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
-
-- 455 分 · 336 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50716345)
-
-> We were flagged for distillation, answered within hours, offered our logs and a call, and heard nothing back. A week later, in the busiest week of our year, the model was gone.
-
-### [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
-
-- 355 分 · 159 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50717029)
-
-> Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.
-
-### [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
-
-- 200 分 · 93 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50713581)
-
-> An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.
-
-### [Caveling-2-Mini \(post-trained/fine-tuned Inkling-2-Mini\)](https://caveman.so/news/introducing-caveling-2-mini)
-
-- 100 分 · 14 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50721160)
-
-> Inkling-2-Mini with 43.1% fewer reasoning tokens and 100.5% of its accuracy at xhigh effort, by fine-tuning only 168 attention tensors. Open weights, Apache-2.0.
-
-### [Take care redacting WebP images](https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html)
-
-- 77 分 · 4 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50710993)
-
-### [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/)
-
-- 60 分 · 34 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50715415)
-
-> In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K\+ docker pulls, 45\+ contributors.
-
-### [Neural Amp Modeler \(Nam\) Architecture 2 \(A2\)](https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2)
-
-- 47 分 · 18 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50692129)
-
-> The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now.
+> Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate\! Mr. Amodei, tear down this wall\!
 
 ### [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 
-- 45 分 · 12 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50724017)
+- 452 分 · 197 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50724017)
 
 > An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …
 
-### [Jovial J73 Compiler](https://github.com/Zaneham/jovial-compiler)
+### [Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU](https://pryzmera.com/)
 
-- 34 分 · 10 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50721114)
+- 150 分 · 58 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50730306)
 
-> A compiler for the Jovial Language. Contribute to Zaneham/jovial-compiler development by creating an account on GitHub.
+> In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render t…
+
+### [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+
+- 142 分 · 29 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50740535)
+
+> We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.
+
+### [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+
+- 131 分 · 24 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50731215)
+
+### [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+
+- 127 分 · 23 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50732125)
+
+> Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000\+ voices, proactive video, and intelligent eyewear.
+
+### [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
+
+- 122 分 · 88 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50733838)
+
+> Truss is a programming language designed for agent-written software - finiteloop/truss
+
+### [Show HN: Warpspec – TLA\+ model checking on a GPU, 4,600× faster than TLC](https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/)
+
+- 95 分 · 19 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50730725)
+
+> How compiling a TLA\+ spec into fixed-size, bit-packed Rust took PaxosCommit from 4 hours 40 minutes in TLC to 3.65 seconds on an RTX 5090, with TLC's exact state counts
+
+### [SubQSavant: 4M Context Window LLM](https://subq.ai/)
+
+- 57 分 · 15 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50731233)
+
+> Subquadratic is a frontier AI research and infrastructure company building a new class of LLMs.
+
+### [We moved 1.7 TB off pgvector to our own Rust search engine](https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector)
+
+- 27 分 · 10 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50731995)
+
+> How we made search faster, more accurate, and a tenth the cost by moving 1.7 TB of vectors into Orion, our Rust search engine backed by blob storage.
+
+### [Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)
+
+- 23 分 · 15 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50740889)
+
+> I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle.
+
+### [Laravel Rust](https://github.com/laravel/rust-framework)
+
+- 23 分 · 3 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50735847)
+
+> Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust. - laravel/rust-framework
+
+### [Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM](https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/)
+
+- 5 分 · 1 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50742681)
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · +1,587 star/日 — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity \+ infrastructure attack matrices.
-- [obra/superpowers](https://github.com/obra/superpowers) · +1,022 star/日 — An agentic skills framework &amp; software development methodology that works.
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) · +618 star/日 — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · +699 star/日 — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- [cursor/plugins](https://github.com/cursor/plugins) · +228 star/日 — Cursor plugin specification and official plugins
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · +814 star/日 — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [nginx/nginx](https://github.com/nginx/nginx) · +145 star/日 — The official NGINX Open Source repository.
-- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · +164 star/日 — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · +1,595 star/日 — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity \+ infrastructure attack matrices.
+- [obra/superpowers](https://github.com/obra/superpowers) · +973 star/日 — An agentic skills framework &amp; software development methodology that works.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) · +577 star/日 — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) · +557 star/日 — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- [cursor/plugins](https://github.com/cursor/plugins) · +232 star/日 — Cursor plugin specification and official plugins
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · +839 star/日 — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [nginx/nginx](https://github.com/nginx/nginx) · +132 star/日 — The official NGINX Open Source repository.
+- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) · +157 star/日 — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 ---
 
-本期共收录 23 条。
+本期共收录 22 条。
