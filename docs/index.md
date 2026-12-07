@@ -1,4 +1,4 @@
-# 技术雷达 · 2026-12-06
+# 技术雷达 · 2026-12-07
 
 > 自动抓取，数据来自 Hacker News 与 GitHub Trending，按关注方向筛选。标题与描述保留英文原文，链接可直达。
 
@@ -6,105 +6,83 @@
 
 ### [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
 
-- 1195 分 · 788 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50775641)
+- 1243 分 · 831 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50775641)
 
 > https://openai.com/index/joint-statement-recent-advances-cry...
 
-### [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+### [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 
-- 807 分 · 423 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50768834)
-
-### [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
-
-- 463 分 · 156 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50774578)
-
-> Vibe \(formerly Le Chat\) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.
-
-### [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-
-- 446 分 · 142 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50779419)
-
-> Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.
-
-### [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)
-
-- 383 分 · 263 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50777628)
-
-> I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…
-
-### [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
-
-- 285 分 · 110 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50778976)
-
-> Can Claude develop an "Aerial Intelligence" with the right harness?
-
-### [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626)
-
-- 262 分 · 251 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50773224)
-
-> I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought ...
-
-### [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
-
-- 204 分 · 99 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50783703)
+- 1074 分 · 346 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50783703)
 
 > LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.
 
-### [Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming](https://www.youtube.com/watch?v=-1AajkwngqM)
+### [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
-- 167 分 · 59 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50755200)
+- 684 分 · 204 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50779419)
 
-> Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+> Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.
 
-### [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)
+### [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
 
-- 132 分 · 59 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50773105)
+- 563 分 · 160 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50788769)
 
-> MCP Filesystem Tools. Contribute to openai/mcpfs development by creating an account on GitHub.
+> by default, \#Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic \(completely unprompted\). We are literally the product. Insane. $ANT 🤯
 
-### [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)
+### [Android 17 running in a browser tab on Linux compiled to WebAssembly \(unkernel\)](https://wasmdroid.dev/)
 
-- 115 分 · 76 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50779417)
+- 275 分 · 55 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50792971)
 
-> What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.
+> Android, running entirely in your browser: a real Android 17 phone \(LineageOS 24\) in this tab, on a Linux kernel compiled to WebAssembly. Built on unkernel.
 
-### [Just know stuff, or how to achieve success in a machine learning Ph.D \(2023\)](https://kidger.site/thoughts/just-know-stuff/)
+### [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
 
-- 103 分 · 44 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50773386)
+- 144 分 · 117 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50790538)
 
-> Introduction So I recently completed my PhD in Mathematics from the University of Oxford. \(Hurrah\! It was so much fun.\) In 2-and-a-bit years I wrote 12 papers, received 4139 GitHub stars, got 3271 Twitter followers, authored 1 textbook – do…
+> The Pathway to Irreversible Loss of Control
 
-### [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+### [Optimizing beyond the compiler with kernel‑checked equivalence proofs](https://tacitresearch.com/blog/proved-faster-machine-code/)
 
-- 101 分 · 34 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50780294)
+- 61 分 · 11 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50766189)
 
-> A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.
+> An agent rewrites hot functions in compiled programs and proves that each rewrite behaves like the original.
 
-### [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268)
+### [Amazon Ergo vs. Claude: A Code Review Benchmark](https://kodus.io/en/amazon-ergo-vs-claude/)
 
-- 80 分 · 29 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50784182)
+- 22 分 · 4 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50795511)
 
-> 🚨 OpenAI's CFO reveals the "$3B ad run rate" they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀
+> We compared Amazon Ergo and Claude on 30 real PRs to understand which model offers the best balance between code review quality and cost.
 
-### [All-Attention Transformer](https://arxiv.org/abs/1907.01470)
+### [Show HN:GVX - Unprivileged Linux Containers via gVisor \(macOS, Windows, Android\)](https://github.com/gfire-sigs/gvx)
 
-- 47 分 · 9 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50777717)
+- 18 分 · 2 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50774390)
 
-> Transformer networks have lead to important progress in language modeling and machine translation. These models include two consecutive modules, a feed-forward layer and a self-attention layer.
+> Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace.
+
+### [Privacy Violations in LLMs](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html)
+
+- 11 分 · 1 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50799329)
+
+> Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced.
+
+### [Ask HN: Is there a real need for agentic transactions?](https://news.ycombinator.com/item?id=50796130)
+
+- 9 分 · 11 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50796130)
+
+> I'm involved in fintech. A ton of companies makes marketing stunts in line of: "Our agent fully autonomously bought flip-flops on Amazon\!".
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) · +1,171 star/日 — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) · +276 star/日 — Bitcoin Core integration/staging tree
-- [andrewyng/openworker](https://github.com/andrewyng/openworker) · +498 star/日
-- [jundot/omlx](https://github.com/jundot/omlx) · +307 star/日 — LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar
-- [Infisical/infisical](https://github.com/Infisical/infisical) · +702 star/日 — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · +405 star/日 — Chrome DevTools for coding agents
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · +736 star/日 — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
-- [RinDig/icm-architect](https://github.com/RinDig/icm-architect) · +2,810 star/日 — Agent skill: design any process, idea, or problem into an ICM workspace \(folder structure as agent architecture\), or restructure an existing folder into one
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect) · +1,292 star/日 — Agent skill: design any process, idea, or problem into an ICM workspace \(folder structure as agent architecture\), or restructure an existing folder into one
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) · +2,847 star/日 — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) · +573 star/日 — Bitcoin Core integration/staging tree
+- [thesysdev/openui](https://github.com/thesysdev/openui) · +1,306 star/日 — The Open Standard for Generative UI
+- [Infisical/infisical](https://github.com/Infisical/infisical) · +582 star/日 — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+- [jesdga95/basalt](https://github.com/jesdga95/basalt) · +304 star/日 — Local inference engine optimized for NVIDIA Blackwell
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) · +1,026 star/日 — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) · +483 star/日 — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 ---
 
-本期共收录 23 条。
+本期共收录 19 条。
