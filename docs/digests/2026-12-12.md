@@ -4,103 +4,75 @@
 
 ## Hacker News 热门
 
-### [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
-
-- 1780 分 · 878 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50852005)
-
-> See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856
-
 ### [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 
-- 1029 分 · 574 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50857431)
+- 1712 分 · 963 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50857431)
 
 > https://x.com/ArtificialAnlys/status/2131467792155312418
 
-### [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
-
-- 515 分 · 280 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50847550)
-
-> https://applescoop.org/story/anthropic-model-4-gaberil-secre...
-
-### [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885)
-
-- 314 分 · 239 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50855390)
-
-> Claude suspected I was removing DRM from my Kindle books \(which I own\), so it peeked into my Downloads folder \(without my permission\) and then shut itself down.
-
-### [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
-
-- 268 分 · 158 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50823234)
-
-> I have lived in Emacs for years. Lately GNU Emacs could not keep up, and I was spending more time in T3 Code \(a multi-agent coding UI\) than in Emacs. I almost ported my workflow into T3.
-
 ### [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 
-- 191 分 · 64 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50859326)
+- 495 分 · 225 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50859326)
 
 > OpenAI's GPT-6.3 Astra is the \#2 model in the Artificial Analysis Intelligence Index
 
 ### [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)
 
-- 170 分 · 37 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50855968)
+- 222 分 · 42 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50855968)
 
 > Fine-tuning large language models \(LLMs\) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning \(RL\) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs.
 
-### [How Boom Supersonic is building a jet engine from scratch \[video\]](https://www.youtube.com/watch?v=-ieJwYq4j-o)
+### [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 
-- 124 分 · 129 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50843262)
+- 147 分 · 53 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50870018)
 
-> Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+> While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research.
 
-### [I asked my agent for a Kubernetes cluster. It built me Buubernetes](https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to)
+### [OpenAI claims a proof of Schanuel's conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
 
-- 49 分 · 49 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50855832)
+- 97 分 · 49 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50869920)
 
-> I rate my NGINX skills as basic. I’ve done the normal things: web serving, reverse proxy and a few upstreams, some TLS. If something went sideways, I’d be learning the ins and outs on the fly.
-
-### [Google raises Gemini 4 prices by 25%](https://aistudio.google.com/docs/changelog)
-
-- 35 分 · 7 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50858149)
-
-> The fastest path from prompt to production with Gemini
-
-### [Show HN: Trained a 2B LLM for multilingual grammar checking](https://github.com/arnaudsm/Relecture)
-
-- 17 分 · 4 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50807740)
-
-> Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative.
-
-### [Nvidia to stop selling GPUs to some "regional cloud providers"](https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/)
-
-- 17 分 · 1 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50855516)
-
-> Hopes the efforts will prevent chips illegally being sold on to China
+> Contribute to openai/math development by creating an account on GitHub.
 
 ### [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956)
 
-- 12 分 · 10 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50859956)
+- 79 分 · 105 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50859956)
 
 > A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success.
 
-### [OpenAI is looking to IPO in early 2027](https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12)
+### [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)
 
-- 10 分 · 0 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50860085)
+- 51 分 · 52 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50869666)
 
-> The ChatGPT-maker OpenAI is now telling people in the IPO industry that it is optimistic it can go public in the first half of 2027, per sources.
+> Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.
+
+### [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)
+
+- 40 分 · 11 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50869544)
+
+### [Show HN: I left AI agents running for 15 days to build a video codec](https://cribbinsb.github.io/nanocodec/)
+
+- 8 分 · 0 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50866957)
+
+### [Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal](https://github.com/antirez/cohere-asr.c)
+
+- 4 分 · 0 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50868755)
+
+> Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal - antirez/cohere-asr.c
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) · +468 star/日 — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · +462 star/日 — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) · +1,556 star/日 — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat\(企业微信, 企微智能机器人, 公众号\) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT\(GPT\), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · +675 star/日 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) · +178 star/日 — 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40\+ agents
-- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) · +1,279 star/日 — Hindsight: Agent Memory That Learns
-- [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) · +213 star/日 — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-- [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) · +413 star/日 — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) · +1,273 star/日 — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- [zed-industries/gpui](https://github.com/zed-industries/gpui) · +648 star/日 — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) · +926 star/日 — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat\(企业微信, 企微智能机器人, 公众号\) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT\(GPT\), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · +1,068 star/日 — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) · +108 star/日
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · +1,418 star/日 — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · +608 star/日 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) · +223 star/日 — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
 ---
 
-本期共收录 22 条。
+本期共收录 18 条。
