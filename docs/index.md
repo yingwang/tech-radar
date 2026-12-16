@@ -4,104 +4,104 @@
 
 ## Hacker News 热门
 
-### [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-
-- 904 分 · 432 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50899404)
-
-> It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …
-
-### [Gemini Agent](https://gemini.google/overview/agent/)
-
-- 625 分 · 312 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50893169)
-
-> Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.
-
-### [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
-
-- 343 分 · 118 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50905666)
-
-> Expectations of and policy for LLM-generated contributions to Go.
-
-### [Simulating iOS and Android](https://peachsim.com/why)
-
-- 255 分 · 35 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50894740)
-
-> Peach is a clean-room iOS and Android simulator that runs on WebAssembly and WebGPU. An overview of where Peach stands today, how we built it, and the challenges along the way.
-
-### [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
-
-- 245 分 · 68 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50890140)
-
-> GPUI Kit 1.0.0 is the first stable release. From 1.0 on, the Kit's own public API follows semantic versioning: 1.x releases add features and fix bugs without breaking it, and GPUI upgrades, which c...
-
-### [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-
-- 223 分 · 75 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50911482)
-
-> https://artificialanalysis.ai/evaluations/artificial-analysi...
-
 ### [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 
-- 217 分 · 42 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50912948)
+- 951 分 · 294 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50912948)
 
 > Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
+### [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+
+- 934 分 · 452 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50899404)
+
+> It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …
+
+### [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+- 573 分 · 168 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50911482)
+
+> https://artificialanalysis.ai/evaluations/artificial-analysi...
+
+### [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
+
+- 503 分 · 184 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50905666)
+
+> Expectations of and policy for LLM-generated contributions to Go.
+
+### [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+- 326 分 · 163 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50921547)
+
+> Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
+
 ### [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 
-- 171 分 · 105 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50906767)
+- 243 分 · 123 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50906767)
 
 > A rant about software engineering, plus some details about Go dead-code elimination
 
-### [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
+### [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 
-- 156 分 · 30 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50891904)
+- 190 分 · 59 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50920909)
 
-> Estimate LLM weight and KV-cache memory, calculate generation speed in tokens per second, and find the highest-scoring models within your GPU memory budget.
-
-### [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
-
-- 146 分 · 137 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50899093)
-
-### [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-
-- 145 分 · 100 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50906936)
-
-> Review the latest updates and release notes for ChatGPT.
-
-### [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
-
-- 126 分 · 61 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50899739)
-
-> Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.
+> The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...
 
 ### [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm \(10 MB, Pure Rust\)](https://github.com/cleett/amda)
 
-- 103 分 · 23 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50906026)
+- 188 分 · 57 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50906026)
 
 > CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies - cleett/amda
 
+### [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+
+- 184 分 · 98 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50913660)
+
+> Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.
+
+### [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
+
+- 109 分 · 56 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50916885)
+
+> DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness \(DSH\).
+
 ### [Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
 
-- 91 分 · 55 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50905922)
+- 97 分 · 58 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50905922)
 
-### [Launch HN: AgentJam \(YC W25\) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739)
+### [OpenAI: Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)
 
-- 82 分 · 45 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50891739)
+- 68 分 · 40 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50919046)
 
-> I’m Archit, and I created AgentJam \( https://agentjam.com \), which is a network that allows any agent to discover, message, and pay other agents for work.
+> OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+
+### [I Believe Anthropic Is Not Trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy)
+
+- 62 分 · 13 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50922761)
+
+### [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)
+
+- 51 分 · 17 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50922254)
+
+> DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks \(87.6%\) in our coding benchmark, tied \#4 of 36 models, for $14.86 in total. That is 15 points more than 1017 at about the same cost per solved task.
+
+### [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)
+
+- 34 分 · 12 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=50914919)
+
+> Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL. - yazinsai/localgpt
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · +1,685 star/日 — Autonomous Hacking Agent for Red Team
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · +3,193 star/日 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · +672 star/日 — The agent that grows with you
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) · +1,216 star/日 — Minecraft 26.3 rewritten in Rust.
-- [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) · +2,654 star/日 — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- [obra/superpowers](https://github.com/obra/superpowers) · +588 star/日 — An agentic skills framework &amp; software development methodology that works.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) · +968 star/日 — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) · +76 star/日 — Kronos: A Foundation Model for the Language of Financial Markets
+- [openai/plugins](https://github.com/openai/plugins) · +621 star/日 — OpenAI Plugins
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) · +830 star/日 — A fast, native Microsoft Teams chat client.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · +2,126 star/日 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) · +899 star/日 — from vibe coding to agentic engineering - practice makes claude perfect
+- [mattpocock/skills](https://github.com/mattpocock/skills) · +1,313 star/日 — Skills for Real Engineers. Straight from my .agents directory.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · +2,615 star/日 — Autonomous Hacking Agent for Red Team
+- [Zaneris/passenger](https://github.com/Zaneris/passenger) · +521 star/日 — An open-source IDE for C\# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) · +1,040 star/日 — Minecraft 26.3 rewritten in Rust.
 
 ---
 
