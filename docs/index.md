@@ -1,4 +1,4 @@
-# 技术雷达 · 2026-12-24
+# 技术雷达 · 2026-12-25
 
 > 自动抓取，数据来自 Hacker News 与 GitHub Trending，按关注方向筛选。标题与描述保留英文原文，链接可直达。
 
@@ -6,95 +6,57 @@
 
 ### [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 
-- 1756 分 · 523 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51002442)
+- 1764 分 · 524 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51002442)
 
 > Not cool Claude, I'm just trying to audit the security of my own website
 
-### [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
+### [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 
-- 1383 分 · 554 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51002896)
+- 525 分 · 235 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51039008)
 
-> For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code.
-
-### [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
-
-- 390 分 · 147 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51025260)
-
-> Rust written for the CPU can be fast on the GPU. We share our first performance results, including safe Rust that beats a state-of-the-art CUDA library.
-
-### [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
-
-- 324 分 · 98 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51022963)
-
-> Independent Rust \+ Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax
-
-### [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
-
-- 226 分 · 200 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51019266)
-
-> METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.
+> This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively.
 
 ### [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 
-- 194 分 · 93 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51028083)
+- 216 分 · 107 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51028083)
 
 > Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
 
-### [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+### [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
 
-- 158 分 · 59 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51033607)
+- 65 分 · 42 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51041036)
 
-### [Anthropic removed criticism of the company from Claude's pretraining data \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149)
+> Build native iOS and Android apps with React and TypeScript. - margelo/nitro-ui
 
-- 120 分 · 33 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51023360)
+### [LLMs love explaining my own work to me](https://www.mattkeeter.com/blog/2026-12-24-recruiters/)
 
-### [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)
+- 25 分 · 10 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51047027)
 
-- 116 分 · 51 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51036911)
+> A collection of cold emails from recruiters and highly agentic startup founders
 
-### [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
+### [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)
 
-- 112 分 · 14 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51025904)
+- 12 分 · 4 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51049676)
 
-> This article details the inference engineering work required to serve decision models with extraordinarily low latency at scale in production.
+> Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code.
 
-### [Rust Tokio Mutex vs. Std Mutex](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
+### [US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation](https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/)
 
-- 109 分 · 32 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51002242)
-
-> Back when I made my first web application in Rust, I had to choose between Rust's std mutex and the Tokio mutex for storing some shared state. Discussions I saw primarily pointed to performance as a reason to default to the std mutex.
-
-### [Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
-
-- 90 分 · 41 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51011192)
-
-> Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model.
-
-### [Deterministic GPU training and inference with integers instead of floats](https://github.com/dj-haley/nocklayer)
-
-- 55 分 · 15 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51007683)
-
-> Deterministic Cross-Vendor Transformer Training &amp; Inference via Nock-Jetted Fixed-Point SPIR-V - dj-haley/nocklayer
-
-### [Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
-
-- 29 分 · 2 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51037898)
-
-> Empowering everyone to build reliable and efficient software.
+- 8 分 · 0 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51049824)
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · +1,267 star/日 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- [google-gemini/demolab](https://github.com/google-gemini/demolab) · +550 star/日 — Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- [google/skills](https://github.com/google/skills) · +265 star/日 — Agent Skills for Google products and technologies
-- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) · +1,654 star/日 — NVIDIA Open Computer Agent \(NOCA\): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-- [earendil-works/pi](https://github.com/earendil-works/pi) · +424 star/日 — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [stablyai/orca](https://github.com/stablyai/orca) · +3,007 star/日 — Orca lets you run a fleet of bots with your own subscription \(e.g. Claude Code, Grok, Agy, Codex\). Available on desktop, mobile and remote runtime.
-- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) · +851 star/日 — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- [f/prompts.chat](https://github.com/f/prompts.chat) · +146 star/日 — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) · +2,386 star/日 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) · +882 star/日 — Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) · +455 star/日 — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines \+ LLM Agent, precise line-level comments, built-in multi-language ruleset \(NPE, thread-safety, XSS, SQL injection\), OpenAI &amp; Anthropic compatible.
+- [mlflow/mlflow](https://github.com/mlflow/mlflow) · +95 star/日 — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · +1,963 star/日 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) · +1,522 star/日 — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+- [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) · +308 star/日 — Turn Amazon Echos \(Echo Dot 3, Echo Dot 2, Echo 2\) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+- [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) · +55 star/日 — DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
 
 ---
 
-本期共收录 22 条。
+本期共收录 15 条。
