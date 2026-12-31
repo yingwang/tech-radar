@@ -1,101 +1,107 @@
-# 技术雷达 · 2026-12-30
+# 技术雷达 · 2026-12-31
 
 > 自动抓取，数据来自 Hacker News 与 GitHub Trending，按关注方向筛选。标题与描述保留英文原文，链接可直达。
 
 ## Hacker News 热门
 
-### [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+### [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 
-- 1104 分 · 772 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51097445)
+- 1096 分 · 233 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51120884)
 
-### [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
+> How would you write a program that completes “The capital of France is”? Try sampling one token at a time.
 
-- 986 分 · 433 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51104148)
+### [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
 
-### [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+- 916 分 · 348 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51130170)
 
-- 931 分 · 391 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51114459)
+> Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.
 
-### [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil)
+### [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 
-- 747 分 · 351 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51107845)
+- 653 分 · 183 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51120843)
 
-> Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to \#declaude
+> LOG IN, TURN ON, FREAK OUT. Contribute to xraymemory/shrooms.md development by creating an account on GitHub.
 
-### [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+### [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
 
-- 655 分 · 260 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51101985)
+- 567 分 · 142 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51127182)
 
-> https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...
+### [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 
-### [Small, quirky, needy: building language models from scratch \[video\]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+- 546 分 · 435 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51121955)
 
-- 289 分 · 41 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51106023)
+> https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...
 
-> Language is a decentralised system. It lives in every one of us and reflects our culture, knowledge and beliefs in an extremely personal ...
+### [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline)
 
-### [We have forgotten that privacy is a means, not a goal \[video\]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+- 351 分 · 293 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51121758)
 
-- 249 分 · 151 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51108394)
-
-> In the last years, privacy has gained a lot of traction. From being a wish of activists, privacy has become a center of regulations, fund...
-
-### [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
-
-- 240 分 · 266 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51112813)
-
-### [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
-
-- 238 分 · 82 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51104266)
-
-> Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words.
-
-### [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
-
-- 218 分 · 27 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51104907)
-
-### [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
-
-- 212 分 · 70 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51115249)
-
-> No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.
-
-### [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
-
-- 163 分 · 45 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51102137)
-
-> So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.
+> IBM employees affected by the company's decision to end U.S. visa and green card sponsorship for most sponsored positions in its consulting division have until December 31, 2026, to continue working for the company abroad or leave.
 
 ### [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
 
-- 136 分 · 46 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51115843)
+- 212 分 · 70 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51115843)
 
 > We describe Unute, the first formally verified WebAssembly \(Wasm\) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm \(b…
 
-### [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
+### [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color \[video\]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
 
-- 129 分 · 67 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51079151)
+- 201 分 · 56 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51118740)
 
-> An experimental fully GPU-based C compiler. Contribute to kklemon/gpucc development by creating an account on GitHub.
+> In the early days of computing, we used terminals to let other people’s computers draw on our screens. They never really went away, they ...
 
-### [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172)
+### [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
 
-- 84 分 · 70 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51104172)
+- 163 分 · 56 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51122603)
 
-> with jailbroken OWM becoming easily available \(e.g. https://openuncensored.com/ \) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify / Youtube / others.
+### [We liberated WiFi-based distance measurement on the ESP32-C3 \[video\]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
+
+- 145 分 · 27 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51095175)
+
+> The ESP32-C3 has an undocumented hardware feature that can timestamp outgoing and incoming WiFi packets with an accuracy of about 1.5 nan...
+
+### [Oooops they did it again \[video\]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+
+- 140 分 · 58 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51112272)
+
+> Live streaming from the 40th Chaos Communication Congress
+
+### [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)
+
+- 132 分 · 47 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51125566)
+
+> AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots.
+
+### [Show HN: Picgrep – ripgrep for images: cat\{2\} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
+
+- 123 分 · 26 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51129845)
+
+> Grep for local images in Rust — search by objects, layout, OCR &amp; CLIP for terminals and AI agents. - sunmodza/picgrep
+
+### [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+
+- 104 分 · 32 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51133672)
+
+> ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex\_turn\_diff\_event.
+
+### [SectorC: A C Compiler that fits in the 512 byte boot sector](https://github.com/xorvoid/sectorc)
+
+- 103 分 · 9 条讨论 · [HN 讨论帖](https://news.ycombinator.com/item?id=51104448)
+
+> A C Compiler that fits in the 512 byte boot sector of an x86 machine - xorvoid/sectorc
 
 ## GitHub Trending
 
 ### 全部语言
 
-- [cursor/plugins](https://github.com/cursor/plugins) · +2,631 star/日 — Cursor plugin specification and official plugins
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) · +2,252 star/日 — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- [mattpocock/skills](https://github.com/mattpocock/skills) · +1,703 star/日 — Skills for Real Engineers. Straight from my .agents directory.
-- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) · +487 star/日 — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · +1,077 star/日 — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · +2,028 star/日 — Autonomous Hacking Agent for Red Team
-- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) · +626 star/日 — RAGFlow is an agent-native database: a Retrieval-Augmented Generation \(RAG\) engine that grew into context infrastructure.
-- [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) · +978 star/日 — Paused. Updates: thisnick.me/updates
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) · +1,251 star/日 — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [mattpocock/skills](https://github.com/mattpocock/skills) · +1,482 star/日 — Skills for Real Engineers. Straight from my .agents directory.
+- [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) · +178 star/日 — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) · +971 star/日 — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+- [soxoj/maigret](https://github.com/soxoj/maigret) · +134 star/日 — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · +1,192 star/日 — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) · +430 star/日 — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+- [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) · +22 star/日 — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
 
 ---
 
